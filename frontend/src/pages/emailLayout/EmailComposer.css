@@ -1,0 +1,145 @@
+/* PAGE */
+.email-page {
+  min-height: 100vh;
+  padding: 2rem;
+  background: radial-gradient(circle at top, #0b1f4a, #020617);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CARD */
+.email-card {
+  width: 100%;
+  max-width: 1100px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(20px);
+  border-radius: 22px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+  padding: 1.5rem;
+  color: #fff;
+}
+
+/* ROWS */
+.email-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.from-row {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.label {
+  min-width: 60px;
+  color: #cbd5f5;
+  font-size: 0.85rem;
+}
+
+/* INPUT */
+.email-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+.cc-bcc button {
+  background: none;
+  border: none;
+  color: #93c5fd;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+/* TOOLBAR */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 10px;
+  margin: 12px 0;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+}
+
+.toolbar button,
+.toolbar select {
+  background: transparent;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  padding: 4px 6px;
+  font-size: 0.85rem;
+}
+
+.toolbar select {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+}
+
+.divider {
+  width: 1px;
+  background: rgba(255, 255, 255, 0.2);
+  margin: 0 4px;
+}
+
+/* EDITOR */
+.editor {
+  min-height: 240px;
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  outline: none;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* FOOTER */
+.email-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 14px;
+}
+
+.send-btn {
+  padding: 10px 22px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #60a5fa, #f472b6);
+  color: #fff;
+  font-weight: 600;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .email-card {
+    padding: 1rem;
+  }
+
+  .label {
+    min-width: 40px;
+  }
+
+  .toolbar {
+    gap: 4px;
+  }
+}
+
+@media (max-width: 480px) {
+  .email-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cc-bcc {
+    align-self: flex-end;
+  }
+}
